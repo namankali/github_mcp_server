@@ -1,0 +1,16 @@
+-- -- Allow reading required repository metadata
+-- GRANT SELECT (
+--     id,
+--     github_account_id,
+--     github_repo_id,
+--     name,
+--     full_name,
+--     owner_login,
+--     default_branch,
+--     private,
+--     archived,
+--     language,
+--     is_active
+-- )
+-- ON TABLE public.repositories
+-- TO "github-mcp-read";

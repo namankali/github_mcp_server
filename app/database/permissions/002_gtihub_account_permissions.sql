@@ -1,0 +1,11 @@
+-- -- Allow reading only the required GitHub account columns
+-- GRANT SELECT (
+--     id,
+--     user_id,
+--     access_token,
+--     iv,
+--     tag,
+--     github_user_id
+-- )
+-- ON TABLE public.github_accounts
+-- TO "github-mcp-read";
